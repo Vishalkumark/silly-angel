@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Silly Angel ❤️</title>
+  <meta name="description" content="A little digital love letter from Teddy to his Silly Angel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <main>
+    <!-- OPENING -->
+    <section class="screen hero active" id="home">
+      <div class="sticker cat cat-hero">🐱<span>♡</span></div>
+      <p class="eyebrow">A tiny little thing from TEDDY</p>
+      <h1>For My<br><span>Silly Angel</span> ❤️</h1>
+      <p class="hero-sub">I could have just sent you the assignment as text...<br>but I hope you'd like this, my angel.</p>
+      <button class="primary-btn" onclick="showScreen('intro')">Open your little surprise 💌</button>
+      <p class="tiny-note">Made with an unreasonable amount of love.</p>
+    </section>
+
+    <!-- STORY INTRO -->
+    <section class="screen" id="intro">
+      <div class="paper-card intro-card">
+        <div class="sticker cat cat-corner">🐱</div>
+        <p class="eyebrow">OUR STORY ✨</p>
+        <h2>And then, <span>you happened.</span></h2>
+        <p>May 11 — our first moment. Muttukadu Bridge was a beautiful beginning. From our first cafe at Writers Cafe to our first date on May 1 (sorry it went bad for you 🥺), you somehow came into my life like an angel and made everything a little more lively.</p>
+        <p class="story-line">And now... here are 50 reasons why I should marry you. ❤️</p>
+        <button class="primary-btn" onclick="showScreen('reasons')">Now... show me the 50 reasons ❤️</button>
+      </div>
+    </section>
+
+    <!-- REASONS -->
+    <section class="screen reasons-screen" id="reasons">
+      <div class="reason-header">
+        <p class="eyebrow">TEDDY'S LITTLE ASSIGNMENT</p>
+        <h2>50 Reasons<br><span>Why I Should Marry You</span> ❤️</h2>
+        <p class="counter" id="counter">1 / 50</p>
+      </div>
+
+      <div class="reason-stage">
+        <button class="nav-btn left" onclick="prevReason()" aria-label="Previous reason">‹</button>
+        <div class="reason-card" id="reasonCard">
+          <div class="sticker cat cat-card">🐱</div>
+          <p class="reason-number" id="reasonNumber">01</p>
+          <p class="reason-text" id="reasonText"></p>
+          <div class="heart-divider">♡ &nbsp; ♡ &nbsp; ♡</div>
+        </div>
+        <button class="nav-btn right" onclick="nextReason()" aria-label="Next reason">›</button>
+      </div>
+
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="reason-actions">
+        <button class="soft-btn" onclick="prevReason()">← Previous</button>
+        <button class="soft-btn" onclick="nextReason()">Next reason →</button>
+      </div>
+      <button class="final-btn" id="finalBtn" onclick="showScreen('ending')">You've reached the end... 💗</button>
+    </section>
+
+    <!-- ENDING -->
+    <section class="screen ending" id="ending">
+      <div class="sticker cat cat-big">😽<span>♥</span></div>
+      <p class="eyebrow">AND IF 50 REASONS AREN'T ENOUGH...</p>
+      <h2>Here's my real reason.</h2>
+      <div class="love-letter">
+        <p>My Silly Angel,</p>
+        <p>I don't know what the future will bring, but I know one thing for sure — I want to be there for all of it with you.</p>
+        <p>I want to take care of you my whole life. I want you to feel safe, loved and warm under my arms, not just on the good days, but for life.</p>
+        <p>I want to laugh with you, annoy you, make memories with you, stand beside you when life gets difficult, and keep choosing you — again and again and again.</p>
+        <p class="signature">Forever yours,<br><strong>TEDDY 🧸❤️</strong></p>
+      </div>
+      <button class="primary-btn" onclick="showScreen('final')">One last thing... 🥺</button>
+    </section>
+
+    <!-- FINAL -->
+    <section class="screen final-screen" id="final">
+      <div class="final-heart">❤️</div>
+      <p class="eyebrow">MY ANSWER IS ALREADY YES.</p>
+      <h2>So, Silly Angel...</h2>
+      <p class="final-question">Will you let this Teddy<br>keep loving you for life?</p>
+      <button class="yes-btn" onclick="celebrate()">YES, MY TEDDY ❤️</button>
+      <p id="celebration" class="celebration"></p>
+      <button class="home-btn" onclick="showScreen('home')">⌂ Back to the beginning</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
